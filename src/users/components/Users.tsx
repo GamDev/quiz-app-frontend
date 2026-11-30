@@ -37,7 +37,6 @@ function Users() {
 
     try {
       //   await UserService.deleteUser(user.id);
-      //   // Refresh the users table
       //   setUsers((prev) => prev.filter((u) => u.id !== user.id));
     } catch (err: any) {
       alert(err.message || "Failed to delete user");
